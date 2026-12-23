@@ -1,0 +1,29 @@
+# Checks the formula with Homebrew's own tools on every change: style, and the strict audit with its online checks
+# (the release files must exist). No secret is used.
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Tap this checkout
+        run: |
+          mkdir -p "$(brew --repository)/Library/Taps/zuvosign"
+          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/zuvosign/homebrew-tap"
+          brew trust zuvosign/tap || true
+      - run: brew style zuvosign/tap/zuvosign
+      - run: brew audit --strict --online --formula zuvosign/tap/zuvosign
+      - run: brew install --formula zuvosign/tap/zuvosign
+      - run: brew test zuvosign/tap/zuvosign
