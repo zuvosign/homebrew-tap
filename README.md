@@ -9,7 +9,7 @@ brew install zuvosign/tap/zuvosign
 
 If Homebrew asks you to trust the tap first, run `brew trust zuvosign/tap` and install again.
 
-Then make an API key in ZuvoSign, Developers, API keys, and keep it in the environment (never as a flag):
+Then make an API key in ZuvoSign, Developers, API keys, with the read, files, write and send permissions, and keep it in the environment (never as a flag):
 
 ```
 export ZUVOSIGN_API_KEY=zs_test_...
