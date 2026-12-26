@@ -11,22 +11,22 @@ class Zuvosign < Formula
   on_macos do
     on_arm do
       url "https://github.com/zuvosign/zuvosign-node/releases/download/v0.2.0/zuvosign-0.2.0-darwin-arm64.tar.gz"
-      sha256 "129764fd40bab5f194fe2fc645e6e439267f747144d75074db198cb846fa2a21"
+      sha256 "010d51175ddb89f509253bd9fb7ca8a8093fadeccf976b7f2ac7b20bc39853a1"
     end
     on_intel do
       url "https://github.com/zuvosign/zuvosign-node/releases/download/v0.2.0/zuvosign-0.2.0-darwin-x64.tar.gz"
-      sha256 "8f0a58693a87925c1f9ea41f64d3970e6086ff5fca04b0edd2c12270763f831d"
+      sha256 "50707caa2f5eeb96c9287371db9d0d5b21f04489dee3616ebd1399e47d8fd559"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/zuvosign/zuvosign-node/releases/download/v0.2.0/zuvosign-0.2.0-linux-arm64.tar.gz"
-      sha256 "17674c5a4a4c94fc549a75c2baef11c4556eee55523bec663de9673872993d08"
+      sha256 "ac76ae553508fa704df7de9d70c2e4f19505d9e97d31e5f26bf61c257e914ef4"
     end
     on_intel do
       url "https://github.com/zuvosign/zuvosign-node/releases/download/v0.2.0/zuvosign-0.2.0-linux-x64.tar.gz"
-      sha256 "5bbe4c7372ce7f6cd78e6e68d5132a3c6df0a9f19d900dafafc0b90d37757fcc"
+      sha256 "1fb903507721f848b42306d1a5ed4ae8e3c32ebfbc25a464a86264069ad32991"
     end
   end
 
